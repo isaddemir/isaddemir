@@ -1,27 +1,25 @@
-![MasterHead](https://r4.wallpaperflare.com/wallpaper/183/732/1024/multiple-display-planet-space-solar-system-wallpaper-92d0e59393675ce72be9e84026cbc1d5.jpg)
+# Hi, I'm İsa Demir
 
-#  About Me:
-Hey there! I'm İsa Demir, currently studying Management Information Systems at Atatürk University.<br><br>I'm passionate about front-end development and constantly striving to become a skilled professional in this field. Currently, I have experience in fundamental web technologies such as HTML, CSS, and Bootstrap. I'm also in the process of learning JavaScript. I engage in research and keep up with the latest innovations to continuously enhance my skills.<br><br>My career goal is to gain more knowledge and expertise in front-end development, stay up-to-date with modern web trends, and create user-friendly and impressive web experiences. Some of my standout qualities include analytical thinking, problem-solving skills, and strong communication abilities.<br><br>I closely follow technological advancements and place great importance on staying up-to-date with web design and user experience topics. With a creative and collaborative approach, I am confident in successfully completing projects by working in teams.<br><br>Feel free to connect with me on LinkedIn for networking, collaboration, or exchanging knowledge. I'm eagerly looking forward to exciting opportunities and projects!
+I build AI-assisted products end to end: the interface, the API, the database and the deployment. I mostly work in React/TypeScript and Python/FastAPI, and I use Claude Code and Codex together, splitting work by what each model or agent does best.
 
-<br>
+I also run [Mini Frame Studio](https://instagram.com/miniframe.studio), where I have produced AI-assisted promo videos and visuals for 150+ businesses, and I managed the Trendyol store of [Tays Store](https://taysstore.com), so I know the seller side of e-commerce first hand.
 
-#  Connect with me::
-<a href="https://www.linkedin.com/in/isa-demir-176a00163/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rishav-chanda-b89a791b3" height="30" width="40" /></a>
-<a href="https://www.instagram.com/isaddemir/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rishav_chanda" height="30" width="40" /></a> <br> <br>
+## Featured projects
 
-#  Languages and Tools
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Soru Masası](https://github.com/isaddemir/soru-masasi) · [live demo](https://isademir.tech/soru-masasi/ekibim) | A desk where e-commerce sellers answer customer questions with source-backed AI drafts. Risky messages go to a person, nothing is sent without approval. | React, TypeScript, FastAPI, PostgreSQL (RLS), Gemini, RAG, Playwright, GitHub Actions |
+| [Trendyol question assistant](https://github.com/isaddemir/trendyol-question-assistant) | Matches Trendyol product questions to catalog and live stock data and prepares reply drafts reviewed on Android. | Python, FastAPI, SQLAlchemy, Trendyol API, Gemini, Firebase |
+| [Instagram DM draft assistant](https://github.com/isaddemir/instagram-draft-assistant) | Groups Instagram messages into conversations and drafts replies backed by product and store records. | Node.js, Meta API, LLM, catalog matching |
 
-<img align="left" alt="HTML" width="60px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="60px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="CSS" width="75px" style="padding-right:20px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/512px-Bootstrap_logo.svg.png" />
-<img align="left" alt="JavaScript" width="60px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+## Tools I use
 
-<br> <br> <br>
+- **Frontend:** React, TypeScript, Tailwind CSS, HTML, CSS, JavaScript
+- **Backend and data:** Python, FastAPI, Node.js, PostgreSQL, SQLAlchemy, Alembic
+- **Mobile:** Kotlin, Jetpack Compose
+- **Testing and delivery:** Pytest, Vitest, Playwright, Docker, GitHub Actions, Render, Cloudflare
+- **AI:** Claude Code, Codex, Gemini API, RAG, prompt-injection safeguards
 
+## Contact
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=isaddemir&theme=dark&hide_border=false&include_all_commits=false&count_private=false) <br/> <br>
-![](https://github-readme-streak-stats.herokuapp.com/?user=isaddemir&theme=dark&hide_border=false)<br/> <br>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=isaddemir&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact) <br>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/isa-demir-176a00163/) · [Instagram](https://www.instagram.com/isaddemir/) · [isademir.tech](https://isademir.tech)

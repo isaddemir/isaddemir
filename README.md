@@ -1,8 +1,8 @@
 # Hi, I'm İsa Demir
 
-I build AI-assisted products end to end: the interface, the API, the database and the deployment. I mostly work in React/TypeScript and Python/FastAPI, and I use Claude Code and Codex together, splitting work by what each model or agent does best.
+I build AI-powered web products end to end: the interface, the API, the database, testing and deployment. My recent work focuses on e-commerce: tools that help sellers answer customer questions with drafts grounded in product data, route risky messages to a person and keep each store's data isolated. I mostly work with React/TypeScript and Python/FastAPI on PostgreSQL.
 
-I also run [Mini Frame Studio](https://instagram.com/miniframe.studio), where I have produced AI-assisted promo videos and visuals for 150+ businesses, and I managed the Trendyol store of [Tays Store](https://taysstore.com), so I know the seller side of e-commerce first hand.
+I also run [Mini Frame Studio](https://instagram.com/miniframe.studio), where I have produced promo videos and visuals for 150+ businesses, and I managed the Trendyol store of [Tays Store](https://taysstore.com), so I know the seller side of e-commerce first hand.
 
 ## Featured projects
 

@@ -1,12 +1,12 @@
 # Hi, I'm İsa Demir
 
-I build AI-powered web products end to end: the interface, the API, the database, testing and deployment. My recent work focuses on e-commerce: tools that help sellers answer customer questions with drafts grounded in product data, route risky messages to a person and keep each store's data isolated. I mostly work with React/TypeScript and Python/FastAPI on PostgreSQL.
+I build web products end to end: the interface, the API, the database, testing and deployment. My recent work focuses on e-commerce: tools that help sellers answer customer questions with reply drafts grounded in product data, route risky messages to a person and keep each store's data isolated.
 
 ## Featured projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Soru Masası](https://github.com/isaddemir/soru-masasi) · [live demo](https://isademir.tech/soru-masasi/ekibim) | A desk where e-commerce sellers answer customer questions with source-backed AI drafts. Risky messages go to a person, nothing is sent without approval. | React, TypeScript, FastAPI, PostgreSQL (RLS), Gemini, RAG, Playwright, GitHub Actions |
+| [Soru Masası](https://github.com/isaddemir/soru-masasi) · [live demo](https://isademir.tech/soru-masasi/ekibim) | A desk where e-commerce sellers answer customer questions with source-backed reply drafts. Risky messages go to a person, nothing is sent without approval. | React, TypeScript, FastAPI, PostgreSQL (RLS), Gemini, RAG, Playwright, GitHub Actions |
 | [Trendyol question assistant](https://github.com/isaddemir/trendyol-question-assistant) | Matches Trendyol product questions to catalog and live stock data and prepares reply drafts reviewed on Android. | Python, FastAPI, SQLAlchemy, Trendyol API, Gemini, Firebase |
 | [Instagram DM draft assistant](https://github.com/isaddemir/instagram-draft-assistant) | Groups Instagram messages into conversations and drafts replies backed by product and store records. | Node.js, Meta API, LLM, catalog matching |
 

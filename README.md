@@ -18,7 +18,6 @@ I also run [Mini Frame Studio](https://instagram.com/miniframe.studio), where I 
 - **Backend and data:** Python, FastAPI, Node.js, PostgreSQL, SQLAlchemy, Alembic
 - **Mobile:** Kotlin, Jetpack Compose
 - **Testing and delivery:** Pytest, Vitest, Playwright, Docker, GitHub Actions, Render, Cloudflare
-- **AI:** Claude Code, Codex, Gemini API, RAG, prompt-injection safeguards
 
 ## Contact
 

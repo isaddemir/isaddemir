@@ -2,8 +2,6 @@
 
 I build AI-powered web products end to end: the interface, the API, the database, testing and deployment. My recent work focuses on e-commerce: tools that help sellers answer customer questions with drafts grounded in product data, route risky messages to a person and keep each store's data isolated. I mostly work with React/TypeScript and Python/FastAPI on PostgreSQL.
 
-I also run [Mini Frame Studio](https://instagram.com/miniframe.studio), where I have produced promo videos and visuals for 150+ businesses, and I managed the Trendyol store of [Tays Store](https://taysstore.com), so I know the seller side of e-commerce first hand.
-
 ## Featured projects
 
 | Project | What it does | Stack |
